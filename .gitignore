@@ -1,17 +1,28 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
+# Data files
+data/raw/
+data/interim/
+data/processed/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
 
 # Environment variables
 .env
 
-# Data files
-data/
-*.csv
-*.h5
+# OS files
+.DS_Store
+Thumbs.db
 
-# Reports
-reports/figures/
+# Model artifacts
+models/
+*.pkl
+*.joblib
+
+# Logs
+logs/
+*.log
